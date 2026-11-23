@@ -1,6 +1,11 @@
 {
   "weeks": [
     {
+      "week": "2026-W48",
+      "file": "data/2026-W48.json",
+      "generated_at": "2026-11-23T05:06:02+01:00"
+    },
+    {
       "week": "2026-W47",
       "file": "data/2026-W47.json",
       "generated_at": "2026-11-16T05:06:01+01:00"
